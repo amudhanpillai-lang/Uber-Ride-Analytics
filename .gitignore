@@ -1,0 +1,9 @@
+@'
+.venv/
+.env
+__pycache__/
+.ipynb_checkpoints/
+data/raw/*.csv
+data/processed/*.csv
+reports/sql_exports/uber_bookings.csv
+'@ | Set-Content -Encoding ascii .gitignore

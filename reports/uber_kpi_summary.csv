@@ -1,0 +1,16 @@
+KPI,Value
+Total Bookings,150000.0
+Completed Rides,93000.0
+Customer Cancellations,10500.0
+Driver Cancellations,27000.0
+No Driver Found,10500.0
+Incomplete Rides,9000.0
+Completion Rate (%),62.0
+Overall Cancellation Rate (%),25.0
+Customer Cancellation Rate (%),7.000000000000001
+Driver Cancellation Rate (%),18.0
+Total Completed Booking Value,47260574.0
+Average Completed Booking Value,508.17821505376344
+Average Ride Distance,26.000492903225805
+Average Driver Rating,4.23099247311828
+Average Customer Rating,4.404583870967742

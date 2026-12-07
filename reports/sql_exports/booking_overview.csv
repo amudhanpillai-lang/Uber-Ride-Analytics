@@ -1,0 +1,6 @@
+booking_status,total_bookings,booking_percentage
+Cancelled by Customer,31500,7.0
+Cancelled by Driver,81000,18.0
+Completed,279000,62.0
+Incomplete,27000,6.0
+No Driver Found,31500,7.0

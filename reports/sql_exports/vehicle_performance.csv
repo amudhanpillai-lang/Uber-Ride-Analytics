@@ -1,0 +1,8 @@
+vehicle_type,completed_rides,average_booking_value,total_booking_value,average_distance,average_driver_rating
+Auto,69465,506.48,35182845.0,25.99,4.23
+Bike,42102,509.11,21434739.0,26.0,4.23
+eBike,19653,503.46,9894471.0,26.34,4.23
+Go Mini,55647,507.38,28234254.0,25.99,4.23
+Go Sedan,50028,512.03,25615680.0,25.98,4.23
+Premier Sedan,33756,509.57,17200965.0,25.95,4.23
+Uber XL,8349,505.3,4218768.0,25.72,4.24
